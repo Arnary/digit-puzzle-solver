@@ -1,0 +1,28 @@
+{
+  "name": "digit-puzzle-solver",
+  "version": "1.0.0",
+  "description": "Finds the longest chain of numeric fragments connected by matching 2-digit prefix/suffix.",
+  "main": "dist/solve.js",
+  "scripts": {
+    "start": "ts-node src/solve.ts",
+    "build": "tsc",
+    "run:built": "node dist/solve.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Arnary/digit-puzzle-solver.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Arnary/digit-puzzle-solver/issues"
+  },
+  "homepage": "https://github.com/Arnary/digit-puzzle-solver#readme",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
